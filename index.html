@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/output.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Chewy&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Shopping list app</title>
+</head>
+<body class="font-Montserrat w-screen  min-h-screen bg-zinc-200 flex flex-col justify-center items-center">
+    <main class="w-full md:max-w-135 h-auto min-h-screen border bg-white flex flex-col gap-5 md:gap-10 px-5 md:px-10 ">
+
+         <h1 class="font-bold text-xl md:2xl text-center">
+            Shopping List
+        </h1>
+
+        
+
+        <!-- Form for submission -->
+
+        <form action="" id="form-item" name="Shopping-form" class="w-full h-fit bg-green-50 flex flex-col gap-5 justify-center md:gap-10 ">
+
+            <input type="text" id="input-item" placeholder="Enter item"  class=" py-2 w-full md:w-[100] placeholder:text-black border rounded-sm focus:border focus:border-gray-200 focus:border-t-2 focus:outline-gray-500 ">
+
+            <button type="submit" class=" Btn-addItem w-full max-w-[35%] md:max-w-36 h-8 md:h-10 rounded-sm md:rounded-lg text-sm bg-black text-white flex flex-row gap-2 justify-center items-center ">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"        class="size-4 text-white"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+            </svg> Add item
+
+
+            </button>
+
+        </form>
+
+        <input type="text" id="Filter-items" placeholder="Filter Items" class="py-2.5 filter placeholder:text-gray-500 focus:border focus:border-b-gray-200 focus:border-x-0 focus:border-t-0 focus:outline-0">
+
+        <ul class="w-full h-auto list-none item-list flex flex-col md:flex-row flex-wrap gap-2 ">
+
+            <!-- <li id="list-item" class=" w-full md:max-w-[90%] h-10 md:h-16 border bg-blue-100 flex flex-row justify-between items-center px-1.5 text-base md:text-lg ">
+
+                Milk <button class="flex items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-4 md:size-6 text-red-500"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>
+                </button>
+
+
+            </li> -->
+
+        </ul>
+
+
+        <button type="button" id="Clear-all" class="  w-full  md:max-w-48 lg:max-w-full h-12 md:mx-auto mt-5 md:h-16 rounded-sm md:rounded-lg text-sm bg-black text-white flex flex-row gap-2 justify-center items-center ">Clear All</button>
+
+
+
+    </main>
+  
+
+   
+    
+
+    <script src="./main.js"></script>
+</body>
+</html>

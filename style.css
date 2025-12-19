@@ -1,0 +1,29 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Chewy&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import 'tailwindcss';
+
+
+@theme{
+    --font-Montserrat: "Montserrat", sans-seri
+}
+
+@layer components {
+  .item-row {
+    @apply w-full  md:w-[45%] shrink-0
+           h-10 md:h-12
+           border bg-blue-100
+           flex justify-between items-center
+           px-1.5 text-base md:text-lg font-bold;
+  }
+
+  .error-container{
+    @apply w-48 h-16 bg-red-200 flex items-center justify-center mx-auto;
+  }
+
+  .error-msg{
+    @apply text-base text-center;
+}
+
+}
